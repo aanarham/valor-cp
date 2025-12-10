@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT. VALOR INSPIRATION PESONA | Distributor Produk Terbaik</title>
+    <!-- Muat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Muat Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Konfigurasi Tailwind untuk tema gelap dan warna custom -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Tema Gelap dengan Aksen Coklat Emas (#9C5C07)
+                        'vip-accent': '#9C5C07', // Warna Aksen Utama (Emas Gelap)
+                        'vip-background': '#0A0A0A', // Latar Belakang Sangat Gelap
+                        'vip-card': '#1a1a1a', // Warna Card/Container Lebih Cerah dari BG
+                        'vip-text-light': '#F3F4F6', // Text Utama (Putih Pudar)
+                        'vip-text-muted': '#A1A1AA', // Text Sekunder/Kecil
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Gaya Kustom untuk Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Ikon yang di-render oleh Lucide */
+        .icon {
+            display: inline-block;
+            vertical-align: middle;
+        }
+        /* Gaya dasar untuk setiap section agar terlihat tebal dan terpisah */
+        .section-container {
+            padding: 8rem 1rem; /* Padding yang lebih besar untuk kesan minimalis/lapang */
+            max-width: 1024px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        /* Card style yang digunakan di seluruh situs */
+        .vip-content-card {
+            @apply p-6 sm:p-8 bg-vip-card rounded-xl border border-gray-800 transition duration-300 hover:border-vip-accent shadow-xl;
+        }
+        /* Heading style */
+        .section-heading {
+            @apply text-5xl sm:text-6xl font-extrabold text-vip-text-light mb-4;
+        }
+        /* Subtitle style */
+        .section-subheading {
+            @apply text-xl font-medium text-vip-accent mb-12;
+        }
+        /* Tombol utama dengan aksen hover */
+        .vip-btn {
+            @apply inline-flex items-center text-white font-semibold px-6 py-3 rounded-lg bg-vip-accent shadow-lg shadow-vip-accent/30 transition duration-300 transform hover:scale-[1.02] hover:bg-[#B76F08] focus:outline-none focus:ring-4 focus:ring-vip-accent/50;
+        }
+        
+    </style>
+</head>
+<body class="bg-vip-background text-vip-text-light font-sans">
+
+    <!-- 1. Header dan Navigasi -->
+    <header class="sticky top-0 z-50 bg-vip-background/95 backdrop-blur-sm shadow-xl border-b border-gray-800">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <!-- Logo/Nama Perusahaan -->
+            <a href="#hero" class="text-2xl font-bold text-vip-accent tracking-wider hover:text-vip-text-light transition duration-150">PT. VIP</a>
+            
+            <!-- Tombol Menu Mobile -->
+            <button id="menu-toggle" class="lg:hidden text-vip-accent focus:outline-none p-2 rounded-lg hover:bg-vip-card">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+
+            <!-- Navigasi Desktop -->
+            <div class="hidden lg:flex space-x-6 text-vip-text-light font-medium">
+                <a href="#tentang" class="hover:text-vip-accent transition duration-150">Tentang</a>
+                <a href="#jaringan" class="hover:text-vip-accent transition duration-150">Jaringan</a>
+                <a href="#brand" class="hover:text-vip-accent transition duration-150">Brand</a>
+                <a href="#tim" class="hover:text-vip-accent transition duration-150">Tim</a>
+                <a href="#kontak" class="vip-btn px-4 py-1.5 shadow-none">Hubungi Kami</a>
+            </div>
+        </nav>
+        
+        <!-- Menu Mobile (Tersembunyi secara default) -->
+        <div id="mobile-menu" class="lg:hidden hidden bg-vip-card shadow-inner pb-4 border-t border-gray-800">
+            <a href="#tentang" class="block px-6 py-3 text-vip-text-light hover:bg-gray-800" onclick="closeMenu()">Tentang Kami</a>
+            <a href="#jaringan" class="block px-6 py-3 text-vip-text-light hover:bg-gray-800" onclick="closeMenu()">Jaringan</a>
+            <a href="#brand" class="block px-6 py-3 text-vip-text-light hover:bg-gray-800" onclick="closeMenu()">Brand</a>
+            <a href="#tim" class="block px-6 py-3 text-vip-text-light hover:bg-gray-800" onclick="closeMenu()">Tim Kami</a>
+            <a href="#kontak" class="vip-btn block mx-6 mt-3 text-center">Hubungi Kami</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. Hero Section -->
+        <section id="hero" class="section-container min-h-[80vh] flex items-center justify-center text-center">
+            <div class="max-w-4xl mx-auto p-4">
+                <p class="text-lg sm:text-xl font-semibold mb-4 text-vip-accent uppercase tracking-widest animate-pulse">
+                    VIP
+                </p>
+                <h1 class="text-6xl sm:text-8xl font-black mb-6 leading-tight text-vip-text-light">
+                    PT VALOR INSPIRATION PESONA
+                </h1>
+                <p class="text-xl sm:text-2xl max-w-3xl mx-auto mb-10 text-vip-text-muted">
+                    Distributor Terpercaya untuk Produk Lokal & Impor. Menjangkau seluruh Sulawesi dan berupaya menjadi yang terbaik di Indonesia.
+                </p>
+                <a href="#tentang" class="vip-btn">
+                    Jelajahi Profil Kami <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- 3. Tentang Kami & Visi Misi -->
+        <section id="tentang" class="section-container border-t border-gray-800">
+            <p class="text-3xl font-medium text-vip-accent mb-4">01. Tentang Kami</p>
+            <h2 class="section-heading">
+                Transformasi dan Komitmen PT. VIP.
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-10 mt-12">
+                <div class="space-y-6 text-vip-text-muted text-lg">
+                    <p>
+                        PT. VALOR INSPIRATION PESONA adalah perusahaan yang bergerak di bidang distribusi dan penjualan produk lokal maupun impor. Kami berusaha menjadi perusahaan distribusi dan penjualan yang terbaik di wilayah Sulawesi dan lainnya.
+                    </p>
+                    <p class="border-l-4 border-vip-accent pl-4 italic bg-vip-card p-4 rounded-lg text-vip-text-light">
+                        Didirikan awalnya pada tahun 2002 di Kota Makassar dengan nama **UD. MEGAH SARI**, awalnya fokus pada distribusi khusus produk salon seperti *treatment* dan alat-alat salon.
+                    </p>
+                    <p>
+                        Pada tahun 2013, usaha ini resmi bertransformasi menjadi **PT. VALOR INSPIRATION PESONA**. Saat ini, perusahaan telah mendistribusikan beberapa *brand* retail selain produk/alat salon, seperti kosmetik dan non-kosmetik, memperluas jangkauan layanan kami.
+                    </p>
+                </div>
+
+                <!-- Visi Misi Card (Kolom Kanan) -->
+                <div class="space-y-8">
+                    <!-- Visi Card -->
+                    <div class="vip-content-card bg-vip-accent/10 border-vip-accent/50">
+                        <i data-lucide="eye" class="w-8 h-8 mb-4 text-vip-accent"></i>
+                        <h3 class="text-2xl font-bold mb-2 text-vip-accent">Visi</h3>
+                        <p class="text-xl font-medium text-vip-text-light">Menjadi perusahaan distribusi **terbaik di Indonesia**.</p>
+                    </div>
+
+                    <!-- Misi Card -->
+                    <div class="vip-content-card">
+                        <i data-lucide="target" class="w-8 h-8 mb-4 text-vip-accent"></i>
+                        <h3 class="text-2xl font-bold mb-4 text-vip-text-light">Misi Utama</h3>
+                        <ul class="space-y-3 text-vip-text-muted">
+                            <li class="flex items-start"><i data-lucide="check" class="w-5 h-5 mr-3 mt-1 text-vip-accent flex-shrink-0"></i> <span>Mendistribusikan penjualan produk secara merata.</span></li>
+                            <li class="flex items-start"><i data-lucide="check" class="w-5 h-5 mr-3 mt-1 text-vip-accent flex-shrink-0"></i> <span>Memberikan pelayanan optimal kepada seluruh *outlet*.</span></li>
+                            <li class="flex items-start"><i data-lucide="check" class="w-5 h-5 mr-3 mt-1 text-vip-accent flex-shrink-0"></i> <span>Menciptakan lapangan kerja yang sejahtera dan aman untuk karyawan.</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Jaringan Distribusi -->
+        <section id="jaringan" class="section-container border-t border-gray-800">
+            <p class="text-3xl font-medium text-vip-accent mb-4">02. Jaringan Kami</p>
+            <h2 class="section-heading">
+                Saluran dan Area Jangkuan Utama.
+            </h2>
+
+            <!-- Saluran Distribusi -->
+            <div class="mt-12 mb-20">
+                <h3 class="text-3xl font-bold text-vip-text-light mb-8 border-b border-gray-800 pb-4">Saluran Distribusi</h3>
+                <div class="grid sm:grid-cols-3 gap-8">
+                    <!-- GT Card -->
+                    <div class="vip-content-card text-center">
+                        <i data-lucide="store" class="w-10 h-10 mx-auto mb-4 text-vip-accent"></i>
+                        <h4 class="text-xl font-semibold mb-2 text-vip-text-light">General Trade (GT)</h4>
+                        <p class="text-vip-text-muted">Toko kelontong, warung tradisional, dan pasar.</p>
+                    </div>
+                    <!-- MT Card -->
+                    <div class="vip-content-card text-center">
+                        <i data-lucide="shopping-cart" class="w-10 h-10 mx-auto mb-4 text-vip-accent"></i>
+                        <h4 class="text-xl font-semibold mb-2 text-vip-text-light">Modern Trade (MT)</h4>
+                        <p class="text-vip-text-muted">Swalayan, Supermarket, Mini market, Apotek, Koperasi.</p>
+                    </div>
+                    <!-- Jasa Card -->
+                    <div class="vip-content-card text-center">
+                        <i data-lucide="scissors" class="w-10 h-10 mx-auto mb-4 text-vip-accent"></i>
+                        <h4 class="text-xl font-semibold mb-2 text-vip-text-light">Jasa (Services)</h4>
+                        <p class="text-vip-text-muted">Salon, Barber, Body Spa, Nail & Eyelash house.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Area Distribusi -->
+            <div>
+                <h3 class="text-3xl font-bold text-vip-text-light mb-8 border-b border-gray-800 pb-4">Area Utama (Sulawesi)</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Sulawesi Selatan -->
+                    <div class="vip-content-card">
+                        <h4 class="text-2xl font-bold text-vip-accent mb-3">Sulawesi Selatan</h4>
+                        <p class="text-vip-text-muted text-sm">Makassar, Barru, Pangkep, Pare-pare, Pinrang, Sidrap, Bone, Sengkang, Gowa, Maros, Bulukumba, Palopo, Selayar, Toraja, Enrekang, Masamba, Soppeng, Soroako, Pangkajene, Rappang, Jeneponto.</p>
+                    </div>
+                    <!-- Sulawesi Barat -->
+                    <div class="vip-content-card">
+                        <h4 class="text-2xl font-bold text-vip-accent mb-3">Sulawesi Barat</h4>
+                        <p class="text-vip-text-muted text-sm">Mamuju, Majene, Polewali, Mamasa.</p>
+                    </div>
+                    <!-- Sulawesi Tengah -->
+                    <div class="vip-content-card">
+                        <h4 class="text-2xl font-bold text-vip-accent mb-3">Sulawesi Tengah</h4>
+                        <p class="text-vip-text-muted text-sm">Palu, Morowali, Luwuk, Toli-Toli.</p>
+                    </div>
+                    <!-- Sulawesi Tenggara & Utara -->
+                    <div class="vip-content-card">
+                        <h4 class="text-2xl font-bold text-vip-accent mb-3">Sultra & Sulut</h4>
+                        <p class="text-vip-text-muted text-sm">
+                            **Sultra:** Kolaka, Bau-baru, Kendari. <br>
+                            **Sulut:** Gorontalo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Brand Distribusi -->
+        <section id="brand" class="section-container border-t border-gray-800">
+            <p class="text-3xl font-medium text-vip-accent mb-4">03. Portofolio Brand</p>
+            <h2 class="section-heading">
+                Mitra Utama & Sub Distribusi.
+            </h2>
+
+            <div class="grid lg:grid-cols-2 gap-10 mt-12">
+                <!-- Brand Distribusi Utama -->
+                <div class="vip-content-card">
+                    <h3 class="text-3xl font-bold mb-6 flex items-center text-vip-text-light">
+                        <i data-lucide="package" class="w-6 h-6 mr-3 text-vip-accent"></i> Brand Distribusi Utama
+                    </h3>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-y-4 gap-x-2 text-vip-text-muted font-medium">
+                        <p>GIP</p>
+                        <p>Beautica Cosmetics</p>
+                        <p>Lolane Hair cosmetics</p>
+                        <p>Krasana Hair cosmetics</p>
+                        <p>Evershine cosmetics</p>
+                        <p>Tull & Lumi Tools</p>
+                        <p>Blessing Hair cosmetics</p>
+                        <p>Kansai tools</p>
+                        <p>Oralmo tools</p>
+                        <p>Ridha Cosmetics</p>
+                        <p>Living color Softlens</p>
+                        <p>Melanie</p>
+                        <p>Bebelys</p>
+                    </div>
+                </div>
+
+                <!-- Brand Sub Distribusi -->
+                <div class="vip-content-card">
+                    <h3 class="text-3xl font-bold text-vip-text-light mb-6 flex items-center">
+                        <i data-lucide="star" class="w-6 h-6 mr-3 text-vip-accent"></i> Brand Sub Distribusi
+                    </h3>
+                    <ul class="space-y-2 text-lg text-vip-accent font-semibold">
+                        <li>Matrix & Loreal</li>
+                        <li>Himalaya</li>
+                        <li>NR, Mylea, Gaia, Silky</li>
+                    </ul>
+                    <p class="text-sm mt-4 text-vip-text-muted">Kemitraan yang memperluas jangkauan dan diversifikasi produk kami.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Tim Kami (Menggunakan Layout Minimalis) -->
+        <section id="tim" class="section-container border-t border-gray-800">
+            <p class="text-3xl font-medium text-vip-accent mb-4">04. Struktur Tim</p>
+            <h2 class="section-heading">
+                Kekuatan Utama di Balik Distribusi.
+            </h2>
+
+            <div class="vip-content-card mt-12 overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-700">
+                    <thead class="bg-vip-accent/20">
+                        <tr>
+                            <th scope="col" class="px-6 py-4 text-left text-sm font-medium text-vip-text-light uppercase tracking-wider">Divisi</th>
+                            <th scope="col" class="px-6 py-4 text-left text-sm font-medium text-vip-text-light uppercase tracking-wider">Jabatan</th>
+                            <th scope="col" class="px-6 py-4 text-right text-sm font-medium text-vip-text-light uppercase tracking-wider">Jumlah</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-800 text-vip-text-muted">
+                        
+                        <!-- Marketing & Sales -->
+                        <tr class="hover:bg-gray-800 transition duration-150">
+                            <td class="px-6 py-4 whitespace-nowrap font-semibold text-vip-accent" rowspan="5">Marketing & Sales</td>
+                            <td class="px-6 py-2 whitespace-nowrap">Spv Sales</td> <td class="px-6 py-2 whitespace-nowrap text-right">1</td>
+                        </tr>
+                        <tr class="hover:bg-gray-800 transition duration-150">
+                            <td class="px-6 py-2 whitespace-nowrap">Mix Sales dalam kota</td> <td class="px-6 py-2 whitespace-nowrap text-right">3</td>
+                        </tr>
+                        <tr class="hover:bg-gray-800 transition duration-150">
+                            <td class="px-6 py-2 whitespace-nowrap">Mix Sales Luar kota</td> <td class="px-6 py-2 whitespace-nowrap text-right">3</td>
+                        </tr>
+                        <tr class="hover:bg-gray-800 transition duration-150">
+                            <td class="px-6 py-2 whitespace-nowrap">Exclusive Sales</td> <td class="px-6 py-2 whitespace-nowrap text-right">7</td>
+                        </tr>
+                        <tr class="hover:bg-gray-800 transition duration-150">
+                            <td class="px-6 py-2 whitespace-nowrap">Kampas Sales</td> <td class="px-6 py-2 whitespace-nowrap text-right">1</td>
+                        </tr>
+
+                        <!-- Administrasi -->
+                        <tr class="bg-vip-card/50 hover:bg-gray-800 transition duration-150">
+                            <td class="px-6 py-4 whitespace-nowrap font-semibold text-vip-accent" rowspan="3">Administrasi (Admin)</td>
+                            <td class="px-6 py-2 whitespace-nowrap">Administrasi Stock & delivery</td> <td class="px-6 py-2 whitespace-nowrap text-right">1</td>
+                        </tr>
+                        <tr class="bg-vip-card/50 hover:bg-gray-800 transition duration-150">
+                            <td class="px-6 py-2 whitespace-nowrap">Administrasi Sales & return</td> <td class="px-6 py-2 whitespace-nowrap text-right">1</td>
+                        </tr>
+                        <tr class="bg-vip-card/50 hover:bg-gray-800 transition duration-150">
+                            <td class="px-6 py-2 whitespace-nowrap">Administrasi collection & ppn</td> <td class="px-6 py-2 whitespace-nowrap text-right">1</td>
+                        </tr>
+                        
+                        <!-- Operasional -->
+                        <tr class="hover:bg-gray-800 transition duration-150">
+                            <td class="px-6 py-4 whitespace-nowrap font-semibold text-vip-accent" rowspan="3">Operasional</td>
+                            <td class="px-6 py-2 whitespace-nowrap">Kepala Gudang</td> <td class="px-6 py-2 whitespace-nowrap text-right">2</td>
+                        </tr>
+                        <tr class="hover:bg-gray-800 transition duration-150">
+                            <td class="px-6 py-2 whitespace-nowrap">Helper</td> <td class="px-6 py-2 whitespace-nowrap text-right">4</td>
+                        </tr>
+                        <tr class="hover:bg-gray-800 transition duration-150">
+                            <td class="px-6 py-2 whitespace-nowrap">Kurir</td> <td class="px-6 py-2 whitespace-nowrap text-right">3</td>
+                        </tr>
+
+                    </tbody>
+                    <tfoot>
+                        <tr class="text-vip-accent border-t border-vip-accent/50 font-extrabold text-lg">
+                            <td class="px-6 py-4 text-left" colspan="2">TOTAL KARYAWAN</td>
+                            <td class="px-6 py-4 text-right">22</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- 7. Hubungi Kami (Footer Style) -->
+        <section id="kontak" class="section-container border-t border-gray-800">
+            <div class="text-center">
+                <p class="text-3xl font-medium text-vip-accent mb-4">05. Kontak</p>
+                <h2 class="section-heading mb-16">
+                    Mari Berkolaborasi.
+                </h2>
+                <a href="mailto:valorinspirationpesona@gmail.com" class="vip-btn text-xl sm:text-2xl py-4 px-8">
+                    Kirim Email ke Kami <i data-lucide="mail" class="w-6 h-6 ml-3"></i>
+                </a>
+            </div>
+
+            <!-- Detail Kontak -->
+            <div class="grid sm:grid-cols-3 gap-8 mt-16 max-w-4xl mx-auto text-center">
+                
+                <div class="p-4">
+                    <i data-lucide="map-pin" class="w-8 h-8 mx-auto mb-3 text-vip-accent"></i>
+                    <h4 class="text-xl font-bold text-vip-text-light mb-1">Alamat</h4>
+                    <p class="text-vip-text-muted">Veteran Selatan no 50, Makassar, Sulsel</p>
+                </div>
+
+                <div class="p-4">
+                    <i data-lucide="phone" class="w-8 h-8 mx-auto mb-3 text-vip-accent"></i>
+                    <h4 class="text-xl font-bold text-vip-text-light mb-1">Telepon</h4>
+                    <p class="text-vip-text-muted">+628124232488</p>
+                </div>
+
+                <div class="p-4">
+                    <i data-lucide="instagram" class="w-8 h-8 mx-auto mb-3 text-vip-accent"></i>
+                    <h4 class="text-xl font-bold text-vip-text-light mb-1">Sosial Media</h4>
+                    <p class="text-vip-text-muted hover:text-vip-accent transition duration-150">Instagram / LinkedIn</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. Footer -->
+    <footer class="bg-vip-background border-t border-gray-800 py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-lg font-bold text-vip-accent mb-2">PT. VALOR INSPIRATION PESONA</p>
+            <p class="text-sm text-vip-text-muted">Desain terinspirasi dari modern portfolio. Dibuat dengan Tailwind CSS.</p>
+            <p class="text-xs text-gray-700 mt-2">&copy; 2024 All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Inisialisasi Lucide Icons
+        lucide.createIcons();
+
+        // Logika Toggle Menu Mobile
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            // Mengganti ikon menu menjadi close atau sebaliknya
+            const icon = menuToggle.querySelector('i');
+            const isHidden = mobileMenu.classList.contains('hidden');
+            icon.setAttribute('data-lucide', isHidden ? 'menu' : 'x');
+            lucide.createIcons(); // Re-render ikon setelah perubahan
+        });
+        
+        // Fungsi untuk menutup menu mobile saat link diklik (untuk navigasi smooth)
+        function closeMenu() {
+            if (!mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+                document.querySelector('#menu-toggle i').setAttribute('data-lucide', 'menu');
+                lucide.createIcons();
+            }
+        }
+        
+        // Logika Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                // Mengambil target scroll, pastikan ada target yang valid
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+    </script>
+</body>
+</html>
